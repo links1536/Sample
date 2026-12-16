@@ -277,7 +277,7 @@
         "com.unity.render-pipelines.core": "17.4.0",
         "com.unity.render-pipelines.universal": "17.4.0"
       },
-      "hash": "2e126cd489c510508c01df4bace75973747090f6"
+      "hash": "c53c366e6cd16b82546a9516a82c24201bad4f83"
     },
     "jp.links1536.aria-logging": {
       "version": "https://github.com/links1536/AriaPackages.git?path=Packages/jp.links1536.aria-logging",
