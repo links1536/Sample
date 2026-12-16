@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!114 &-5142756591851955727
 MonoBehaviour:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -40,8 +40,7 @@ MonoBehaviour:
   m_RendererFeatures:
   - {fileID: -5142756591851955727}
   - {fileID: 7205222017806164976}
-  m_RendererFeatureMap: f1995d902042a1b8f0e328134017fe63
-  m_UseNativeRenderPass: 0
+  m_RendererFeatureMap: f1995d902042a1b8f0e328134017fe63l
   postProcessData: {fileID: 11400000, guid: fbfa486ddef52e443ad55751b268dd6b, type: 2}
   m_AssetVersion: 3
   m_PrepassLayerMask:
@@ -56,6 +55,8 @@ MonoBehaviour:
   m_DefaultStencilState:
     overrideStencilState: 0
     stencilReference: 0
+    stencilReadMask: 15
+    stencilWriteMask: 15
     stencilCompareFunction: 8
     passOperation: 2
     failOperation: 0
@@ -66,11 +67,13 @@ MonoBehaviour:
   m_CopyDepthMode: 0
   m_DepthAttachmentFormat: 0
   m_DepthTextureFormat: 0
+  m_ShadowmapStencil: 0
   m_AccurateGbufferNormals: 0
   m_IntermediateTextureMode: 0
+  m_TileOnlyMode: 0
 --- !u!114 &7205222017806164976
 MonoBehaviour:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
